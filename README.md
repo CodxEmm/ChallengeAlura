@@ -1,32 +1,38 @@
-# Título del proyecto
+# Chatbot de soporte para una tienda online de plomería
 
-Challenge Alura Emmanuel Montiel Mendieta
+Challenge Alura - Proyecto basado en documentos de soporte y operaciones de una tienda online de plomería.
 
 ## 🔨 Funcionalidades del proyecto
 
-Repositorio de Agente Asistente para dudas de E-Comerce, armado como parte del Challenge de Alura Latam. Es un asistente virtual interactivo que utiliza una arquitectura RAG (Retrieval-Augmented Generation) con el fin de resolver las dudas de los clientes sobre temas de ren
+Este repositorio contiene un asistente virtual interactivo que utiliza una arquitectura RAG (Retrieval-Augmented Generation) para responder preguntas frecuentes sobre:
+
+- tiempos y costos de envío
+- políticas de reembolso y devoluciones
+- métodos de pago
+- soporte general del ecommerce
 
 ## ✔️ Técnicas y tecnologías utilizadas
 
 Las técnicas y tecnologías utilizadas son:
 
-- Programación en Python  
-- Uso de la API Gemini  
-- Uso del framework LangChain  
-- Cadenas simples  
-- Agente orquestador  
-- Agente como herramientas  
+- Programación en Python
+- Uso de la API Gemini
+- Uso del framework LangChain
+- Cadenas simples
+- Recuperación aumentada por generación (RAG)
+- Indexación vectorial con FAISS
+- Embeddings locales con Hugging Face
 
 ## 🛠️ Abrir y ejecutar el proyecto
 
-Después de descargar el proyecto, puedes abrirlo con Visual Studio Code. A continuación, es necesario preparar tu entorno. Para ello:
+Después de descargar el proyecto, puedes abrirlo con Visual Studio Code. A continuación, es necesario preparar tu entorno.
 
 ### venv en Windows:
 
 ```bash
 python -m venv .venv-gemini-3
 .\.venv-gemini-3\Scripts\activate
-````
+```
 
 ### venv en Mac/Linux:
 
@@ -41,9 +47,39 @@ Después, instala los paquetes utilizando:
 pip install -r requirements.txt
 ```
 
-## 🔑 Generar API\_KEY y asociarla al archivo .env
+## 🔑 Generar API_KEY y asociarla al archivo .env
 
 ```python
 GEMINI_API_KEY = "TU_API_KEY_AQUÍ"
-COHERE_API_KEY = "TU_API_KEY_AQUÍ"
+OPENAI_API_KEY = "TU_API_KEY_AQUÍ"  # opcional
 ```
+
+## 📁 Estructura del proyecto
+
+```text
+ChallengeAlura/
+├── app.py
+├── chatbot.py
+├── my_helper.py
+├── my_keys.py
+├── requirements.txt
+├── README.md
+└── datos/
+    ├── Guia_de_Tiempos_y_Costos_de_Envio_ApaFix.pdf
+    ├── Politica_de_Reembolsos_y_Devoluciones_ApaFix.pdf
+    └── Preguntas_Frecuentes_sobre_Metodos_de_Pago_ApaFix.pdf
+```
+
+## ▶️ Ejecutar la aplicación
+
+```bash
+python app.py
+```
+
+## 💬 Ejemplos de preguntas
+
+- ¿Cuáles son los tiempos mínimos de entrega?
+- ¿Cuál es la política de devoluciones?
+- ¿Qué métodos de pago aceptan?
+- ¿Cómo funciona el soporte de la tienda?
+
