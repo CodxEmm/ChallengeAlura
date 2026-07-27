@@ -76,6 +76,22 @@ ChallengeAlura/
 python app.py
 ```
 
+## 🌐 Interfaz web sencilla
+
+Se agregó una interfaz web simple basada en FastAPI para probar el chatbot desde el navegador.
+
+### Ejecutar la interfaz
+
+```bash
+uvicorn app_web:app --host 0.0.0.0 --port 8000
+```
+
+Luego abre en tu navegador:
+
+```text
+http://localhost:8000
+```
+
 ## 💬 Ejemplos de preguntas
 
 - ¿Cuáles son los tiempos mínimos de entrega?

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chatbot ApaFix</title>
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Asistente de soporte ApaFix</h1>
+        <p>Pregúntame sobre envíos, devoluciones, pagos o soporte.</p>
+
+        <div id="chat" class="chat"></div>
+
+        <form id="form-chat">
+            <input id="mensaje" type="text" placeholder="Escribe tu pregunta..." autocomplete="off" />
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+
+    <script>
+        const chat = document.getElementById('chat');
+        const form = document.getElementById('form-chat');
+        const input = document.getElementById('mensaje');
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const texto = input.value.trim();
+            if (!texto) return;
+
+            agregarMensaje('Tú', texto);
+            input.value = '';
+
+            const respuesta = await fetch('/chat', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ mensaje: texto })
+            });
+
+            const data = await respuesta.json();
+            agregarMensaje('Asistente', data.respuesta);
+        });
+
+        function agregarMensaje(remitente, texto) {
+            const div = document.createElement('div');
+            div.className = 'mensaje';
+            div.innerHTML = `<strong>${remitente}:</strong> ${texto}`;
+            chat.appendChild(div);
+            chat.scrollTop = chat.scrollHeight;
+        }
+    </script>
+</body>
+</html>
