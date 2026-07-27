@@ -105,6 +105,7 @@ http://localhost:8000
 
 
 ## 💬 Despliegue del chatbot en OCI
+<img width="1915" height="747" alt="image" src="https://github.com/user-attachments/assets/e61c2f6a-d60f-4c01-a090-ba8c09d3088e" />
 <img width="1907" height="1002" alt="Captura de pantalla 2026-07-27 000621" src="https://github.com/user-attachments/assets/16f1f967-0ca7-4947-82d2-f3f35631822c" />
 <img width="1917" height="1198" alt="Captura de pantalla 2026-07-27 000608" src="https://github.com/user-attachments/assets/4f02e442-9f75-4d80-beb9-a97e800093f3" />
 <img width="1037" height="790" alt="image" src="https://github.com/user-attachments/assets/b7bf154c-bdba-4baf-abc0-690db36289ac" />
