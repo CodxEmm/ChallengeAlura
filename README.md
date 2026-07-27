@@ -4,7 +4,7 @@ Challenge Alura Emmanuel Montiel Mendieta
 
 ## 🔨 Funcionalidades del proyecto
 
-Repositorio de Agente Educativo de IA, armado como parte del Challenge de Alura Latam. Es un asistente virtual interactivo que utiliza una arquitectura RAG (Retrieval-Augmented Generation) para resolver las dudas de los estudiantes sobre 
+Repositorio de Agente Asistente para dudas de E-Comerce, armado como parte del Challenge de Alura Latam. Es un asistente virtual interactivo que utiliza una arquitectura RAG (Retrieval-Augmented Generation) con el fin de resolver las dudas de los clientes sobre temas de ren
 
 ## ✔️ Técnicas y tecnologías utilizadas
 

@@ -1,5 +1,4 @@
 .env
-.cache/
-.bash_history
-*.db
-*.legal-dis...
+
+*__pycache__/
+*venv*/
