@@ -83,4 +83,9 @@ python app.py
 - ¿Qué métodos de pago aceptan?
 - ¿Cómo funciona el soporte de la tienda?
 
+## 💬 Chatbot funcionando en local
+
 <img width="868" height="402" alt="Captura de pantalla 2026-07-26 214327" src="https://github.com/user-attachments/assets/0ba9502b-c7f2-4ce7-8ad6-6af59ea69bbe" />
+
+
+## 💬 Despliegue del chatbot en OCI
